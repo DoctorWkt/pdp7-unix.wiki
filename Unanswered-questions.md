@@ -10,6 +10,10 @@ Unanswered questions:
 * character shapes file: one or two?  filename??
 * character shapes: diagonal line handling
 
-* pd: creates ".." using creat?! or halts system?!!
+* pd: creates ".." (plain file) using creat?! or halts system?!!
 
+* superuser can "creat" new directories?
+
+* cold start:
+  + how were paper tapes prepared? no programs use pptout device
  
