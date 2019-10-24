@@ -17,11 +17,17 @@ https://www.bell-labs.com/usr/dmr/www/1stEdman.html
 https://www.bell-labs.com/usr/dmr/www/kbman.html
 https://www.bell-labs.com/usr/dmr/www/kbman.pdf
 
+1972: PDP-11 TMG Manual (McIlroy):
+https://www.tuhs.org/Archive/Distributions/Research/1972_stuff/tmg.pdf
+
 1973: THE PROGRAMMING LANGUAGE B (Kernighan, Johnson):
 https://www.bell-labs.com/usr/dmr/www/bintro.html
 
 ????: B Tutorial (Kernighan):
 https://www.bell-labs.com/usr/dmr/www/btut.pdf
+
+1975: 6th Edition TMG (in PDP-11 assembler):
+https://github.com/dspinellis/unix-history-repo/tree/Research-V6-Snapshot-Development/usr/source/tmg
 
 1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (Ritchie):
 https://www.bell-labs.com/usr/dmr/www/hist.html
