@@ -35,12 +35,12 @@
 |psych.s     | ??? uses display                                             |
 |rm.s        | remove files; in image?                                      |
 |rn.s        | rename files?; in image                                      |
-|roff.s      | runoff clone; not fully tested; in image                     |
-|sN.s        | system; works; in image                                      |
+|roff.s      | runoff clone; entered twice; not fully tested; in image                     |
+|sN.s        | system; works; sources in image                                      |
 |s9.s        | system cold start from paper tape; not tested                |
-|salv.s      | filesystem salvager?; ???; in image                          |
-|sh.s        | shell; works? in image as nsh                                |    
-|sop.s       | opcode file for system files                                 |
+|salv.s      | filesystem salvager?; ???; in image!                         |
+|sh.s        | shell; entered twice; works? in image as nsh                 |    
+|sop.s       | opcode file for system files; src in image                     |
 |stN.s       | space travel, uses fops and display; not yet in image        | 
 |stat.s      | file stat; works; in image as nstat                          |
 |tN.s        | TMG?; unknown; not in image                                  |
