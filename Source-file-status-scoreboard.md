@@ -15,7 +15,7 @@
 |chrm.s      |                                                              |
 |cp.s        | copy files; in image?                                        |
 |db.s        | debugger; needs work?                                        |
-|dmabs.s     | writes to paper tape (for cold start???); ???                |
+|dmabs.s     | creates bootable paper tapes (with secondary loader at 017740) |
 |dskio.s     | physical disk I/O library (used by dskres, dsksav); ???      |
 |dskres.s    | disk restore (from image saved by dsksav); ???               |
 |dsksav.s    | save disk image (to second disk surface);                    |
