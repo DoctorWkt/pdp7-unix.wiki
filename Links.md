@@ -6,10 +6,10 @@ https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 CTSS RUNOFF manual (Saltzer, 1966):
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
-1071: First Edition Manual Pages:
+1971: First Edition Manual Pages:
 https://www.bell-labs.com/usr/dmr/www/1stEdman.html
 
-1079: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (dmr):
+1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (dmr):
 https://www.bell-labs.com/usr/dmr/www/hist.html
 
 1984 net.unix-wizards posting by dmr (dsw.s, mention of ".."):
