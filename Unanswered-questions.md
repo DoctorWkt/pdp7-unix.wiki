@@ -1,7 +1,9 @@
 Unanswered questions:
 
+* did the TTY 37 console have tab stops set? at three spaces??
+
 * Where did various sources live??
-* Were there manual pages??
+* Were there on-line manual pages??
 * ".." is link to current directory?
 * t[1-8].s: McIlroy's(?) TMG?
 
