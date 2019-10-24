@@ -6,7 +6,7 @@ https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 1966: CTSS RUNOFF manual (Saltzer):  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
-1967: Project MAC BCPL Reference Manual (M-352):  
+1967: Project MAC BCPL Reference Manual M-352 (Richards):  
 https://www.bell-labs.com/usr/dmr/www/bcpl.html  
 http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
 
