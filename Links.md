@@ -6,17 +6,31 @@ https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 1966: CTSS RUNOFF manual (Saltzer):
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
-1971: First Edition Manual Pages:
+1967: Project MAC BCPL Reference Manual (M-352):
+https://www.bell-labs.com/usr/dmr/www/bcpl.html
+http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
+
+1971: First Edition Manual Pages (Richards):
 https://www.bell-labs.com/usr/dmr/www/1stEdman.html
 
-1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (dmr):
+1972: Users' Reference to B (Thompson):
+https://www.bell-labs.com/usr/dmr/www/kbman.html
+https://www.bell-labs.com/usr/dmr/www/kbman.pdf
+
+B Tutorial (Kernighan):
+https://www.bell-labs.com/usr/dmr/www/btut.pdf
+
+1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (Ritchie):
 https://www.bell-labs.com/usr/dmr/www/hist.html
 
-1984 net.unix-wizards posting by dmr (dsw.s, mention of ".."):
+1984 net.unix-wizards posting of dsw.s, mention of ".." (Ritchie):
 https://groups.google.com/forum/?hl=en#!search/dsw$20pdp7/net.unix-wizards/1vc2i3Uf7NY/6kd5ePEPU5YJ
 
 1980: B used on Merganthaller Phototypesetter (Condon, Kernighan and Thompson):
 https://www.cs.princeton.edu/~bwk/202/summer.scanned.pdf
 
-1989 Interview with Doug McIlroy:
+1989: Interview with Doug McIlroy:
 http://www.princeton.edu/~hos/mike/transcripts/mcilroy.htm
+
+1993: The Development of the C Language (Ritchie)
+https://www.bell-labs.com/usr/dmr/www/chist.html
