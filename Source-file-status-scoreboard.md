@@ -20,7 +20,7 @@
 |dskres.s    | disk restore (from image saved by dsksav); ???               |
 |dsksav.s    | save disk image (to second disk surface);                    |
 |ds.s        | ???                                                          |
-|dsw.s       | ???                                                          |
+|dsw.s       | remove untypable file names: see https://www.bell-labs.com/usr/dmr/www/1stEdman.html man12.pdf p4 |
 |edN.s       | editor; needs work?                                          |                                                      
 |fop.s       | floating point library; ???                                  |                                                             
 |init.s      | init process; works; in image                                |                                                          
