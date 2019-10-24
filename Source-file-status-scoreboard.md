@@ -47,4 +47,4 @@
 |tm.s        | print time; in image                                         |
 |trysys.s    | try new system image; works; in image                        |
 |ttt?.s      | tic tac toe game; unknown; not in image                      |
-|un.s        | ??? (reads n.out file)                                       |                                                            
+|un.s        | print undefined symbols (from n.out file?)                   |                                                            
