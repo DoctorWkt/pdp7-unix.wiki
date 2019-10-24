@@ -1,48 +1,51 @@
 In Chronological order:
 
-1964: "Advice from McIlroy":
+1964: "Advice from McIlroy":  
 https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 
-1966: CTSS RUNOFF manual (Saltzer):
+1966: CTSS RUNOFF manual (Saltzer):  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
-1967: Project MAC BCPL Reference Manual (M-352):
-https://www.bell-labs.com/usr/dmr/www/bcpl.html
+1967: Project MAC BCPL Reference Manual (M-352):  
+https://www.bell-labs.com/usr/dmr/www/bcpl.html  
 http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
 
-1971: First Edition Manual Pages (Richards):
+1970?: The UNIX Time-Sharing System (Ritchie):  
+https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/UnixEditionZero.txt
+
+1971: First Edition Manual Pages (Richards):  
 https://www.bell-labs.com/usr/dmr/www/1stEdman.html
 
-1972: Users' Reference to B (Thompson):
-https://www.bell-labs.com/usr/dmr/www/kbman.html
+1972: Users' Reference to B (Thompson):  
+https://www.bell-labs.com/usr/dmr/www/kbman.html  
 https://www.bell-labs.com/usr/dmr/www/kbman.pdf
 
-1972: PDP-11 TMG Manual (McIlroy):
+1972: PDP-11 TMG Manual (McIlroy):  
 https://www.tuhs.org/Archive/Distributions/Research/1972_stuff/tmg.pdf
 
-1973: THE PROGRAMMING LANGUAGE B (Kernighan, Johnson):
+1973: THE PROGRAMMING LANGUAGE B (Kernighan, Johnson):  
 https://www.bell-labs.com/usr/dmr/www/bintro.html
 
-????: B Tutorial (Kernighan):
+????: B Tutorial (Kernighan):  
 https://www.bell-labs.com/usr/dmr/www/btut.pdf
 
-1975: 6th Edition TMG (in PDP-11 assembler):
+1975: 6th Edition TMG (in PDP-11 assembler):  
 https://github.com/dspinellis/unix-history-repo/tree/Research-V6-Snapshot-Development/usr/source/tmg
 
-1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (Ritchie):
+1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (Ritchie):  
 https://www.bell-labs.com/usr/dmr/www/hist.html
 
-1984 net.unix-wizards posting of dsw.s, mention of ".." (Ritchie):
+1984 net.unix-wizards posting of dsw.s, mention of ".." (Ritchie):  
 https://groups.google.com/forum/?hl=en#!search/dsw$20pdp7/net.unix-wizards/1vc2i3Uf7NY/6kd5ePEPU5YJ
 
-1980: B used on Merganthaller Phototypesetter (Condon, Kernighan and Thompson):
+1980: B used on Merganthaller Phototypesetter (Condon, Kernighan and Thompson):  
 https://www.cs.princeton.edu/~bwk/202/summer.scanned.pdf
 
-1989: Interview with Doug McIlroy:
+1989: Interview with Doug McIlroy:  
 http://www.princeton.edu/~hos/mike/transcripts/mcilroy.htm
 
-????: Primeval C: very early C compilers and language:
+????: Primeval C: very early C compilers and language:  
 https://www.bell-labs.com/usr/dmr/www/primevalC.html
 
-1993: The Development of the C Language (Ritchie)
+1993: The Development of the C Language (Ritchie):  
 https://www.bell-labs.com/usr/dmr/www/chist.html
