@@ -17,7 +17,10 @@ https://www.bell-labs.com/usr/dmr/www/1stEdman.html
 https://www.bell-labs.com/usr/dmr/www/kbman.html
 https://www.bell-labs.com/usr/dmr/www/kbman.pdf
 
-B Tutorial (Kernighan):
+1973: THE PROGRAMMING LANGUAGE B (Kernighan, Johnson):
+https://www.bell-labs.com/usr/dmr/www/bintro.html
+
+????: B Tutorial (Kernighan):
 https://www.bell-labs.com/usr/dmr/www/btut.pdf
 
 1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (Ritchie):
@@ -31,6 +34,9 @@ https://www.cs.princeton.edu/~bwk/202/summer.scanned.pdf
 
 1989: Interview with Doug McIlroy:
 http://www.princeton.edu/~hos/mike/transcripts/mcilroy.htm
+
+????: Primeval C: very early C compilers and language:
+https://www.bell-labs.com/usr/dmr/www/primevalC.html
 
 1993: The Development of the C Language (Ritchie)
 https://www.bell-labs.com/usr/dmr/www/chist.html
