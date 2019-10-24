@@ -35,11 +35,11 @@ https://github.com/dspinellis/unix-history-repo/tree/Research-V6-Snapshot-Develo
 1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (Ritchie):  
 https://www.bell-labs.com/usr/dmr/www/hist.html
 
-1984 net.unix-wizards posting of dsw.s, mention of ".." (Ritchie):  
-https://groups.google.com/forum/?hl=en#!search/dsw$20pdp7/net.unix-wizards/1vc2i3Uf7NY/6kd5ePEPU5YJ
-
 1980: B used on Merganthaller Phototypesetter (Condon, Kernighan and Thompson):  
 https://www.cs.princeton.edu/~bwk/202/summer.scanned.pdf
+
+1984 net.unix-wizards posting of dsw.s, mention of ".." (Ritchie):  
+https://groups.google.com/forum/?hl=en#!search/dsw$20pdp7/net.unix-wizards/1vc2i3Uf7NY/6kd5ePEPU5YJ
 
 1989: Interview with Doug McIlroy:  
 http://www.princeton.edu/~hos/mike/transcripts/mcilroy.htm
