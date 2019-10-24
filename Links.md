@@ -13,11 +13,15 @@ http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.p
 1968: On the Design of Display Processors (Meyer, Sutherland):  
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
 
-1970?: The UNIX Time-Sharing System (Ritchie):  
+1970?: The UNIX Time-Sharing System DRAFT (Ritchie):  
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/UnixEditionZero.txt
 
 1971: First Edition Manual Pages (Richards):  
 https://www.bell-labs.com/usr/dmr/www/1stEdman.html
+
+1971?: First Edition Sources:
+https://minnie.tuhs.org/cgi-bin/utree.pl?file=V1  
+https://github.com/qrush/unix
 
 1972: Users' Reference to B (Thompson):  
 https://www.bell-labs.com/usr/dmr/www/kbman.html  
@@ -28,6 +32,12 @@ https://www.tuhs.org/Archive/Distributions/Research/1972_stuff/tmg.pdf
 
 1972: US Patent 3,653,001: TIME-SHARED COMPUTER GRAPHCS SYSTEM HAVING DATA PROCESSING MEANS AT DISPLAY TERMINALS (Ninke):  
 https://patentimages.storage.googleapis.com/60/f1/93/cc31e936a68450/US3653001.pdf
+
+1972?: Second Edition Manual (Thompson, Ritchie):  
+http://www.bitsavers.org/pdf/bellLabs/unix/Unix_2nd_Edition_Manual_Jun72.pdf
+
+1972: Second Edition Sources:  
+https://minnie.tuhs.org/cgi-bin/utree.pl?file=V2
 
 1973: THE PROGRAMMING LANGUAGE B (Kernighan, Johnson):  
 https://www.bell-labs.com/usr/dmr/www/bintro.html
