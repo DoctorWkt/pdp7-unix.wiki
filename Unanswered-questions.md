@@ -12,10 +12,11 @@ Unanswered questions:
 
 * pd: creates ".." (plain file) using creat?! or halts system?!!
 
-* superuser can call "creat" on existing directory files (truncates to zero length), but not new ones?
+* how were new directories created?
+  superuser can call "creat" on existing directory files (truncates to zero length), but not new ones (creat masks permissions to 017)
 
 * cold start:
-  + how were paper tapes prepared? no programs use pptout device
+  + how were paper tapes prepared?
 
 * did the source files have spaces or tabs:
   aap reports ken said:
