@@ -1,8 +1,8 @@
 |File        | Status                                                       |
 |------------|--------------------------------------------------------------|
-|adm.s       | reads cards, submits job to GECOS? untested!                 |
+|adm.s       | submits job to GECOS? untested!                              |
 |ald.s       | reads binary cards, saves to file? untested!                 |
-|apr.s       | reads cards, submits job to GECOS? untested!                 |                                                                         
+|apr.s       | submits job to GECOS for printing (w/ bogus JCL)? untested!  |                                                                         
 |as.s        | assembler; in image; works                                   |
 |bc.s        | unknown; uses G2 display                                     |
 |bi.s        | B interpreter; works                                         |
@@ -35,12 +35,12 @@
 |psych.s     | ??? uses display                                             |
 |rm.s        | remove files; in image?                                      |
 |rn.s        | rename files?; in image                                      |
-|roff.s      | runoff clone; entered twice; not fully tested; in image                     |
-|sN.s        | system; works; sources in image                                      |
+|roff.s      | runoff clone; entered twice; not fully tested; in image      |
+|sN.s        | system; works; sources in image                              |
 |s9.s        | system cold start from paper tape; not tested                |
 |salv.s      | filesystem salvager?; ???; in image!                         |
 |sh.s        | shell; entered twice; works? in image as nsh                 |    
-|sop.s       | opcode file for system files; src in image                     |
+|sop.s       | opcode file for system files; src in image                   |
 |stN.s       | space travel, uses fops and display; not yet in image        | 
 |stat.s      | file stat; works; in image as nstat                          |
 |tN.s        | TMG?; unknown; not in image                                  |
