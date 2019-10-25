@@ -60,6 +60,9 @@ https://www.cs.princeton.edu/~bwk/202/summer.scanned.pdf
 1984 net.unix-wizards posting of dsw.s, mention of ".." (Ritchie):  
 https://groups.google.com/forum/?hl=en#!search/dsw$20pdp7/net.unix-wizards/1vc2i3Uf7NY/6kd5ePEPU5YJ
 
+1986:  A Research UNIX Reader: Annotated Excerpts from the Programmer’s Manual,1971-1986 (McIlroy):  
+https://www.cs.dartmouth.edu/~doug/reader.pdf
+
 1989: Interview with Doug McIlroy:  
 http://www.princeton.edu/~hos/mike/transcripts/mcilroy.htm
 
