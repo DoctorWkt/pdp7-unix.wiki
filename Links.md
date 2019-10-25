@@ -71,3 +71,6 @@ https://www.bell-labs.com/usr/dmr/www/primevalC.html
 
 1993: The Development of the C Language (Ritchie):  
 https://www.bell-labs.com/usr/dmr/www/chist.html
+
+unknown: THE UNIX ORAL HISTORY PROJECT (interview with Thompson & Ritchie):    
+https://www.princeton.edu/~hos/Mahoney/expotape.htm
