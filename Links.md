@@ -74,3 +74,6 @@ https://www.bell-labs.com/usr/dmr/www/chist.html
 
 unknown: THE UNIX ORAL HISTORY PROJECT (interview with Thompson, Ritchie, McIlroy, Kernighan, Condon, Fraser):    
 https://www.princeton.edu/~hos/Mahoney/expotape.htm
+
+More oral histories:  
+http://doc.cat-v.org/unix/oral-history/
