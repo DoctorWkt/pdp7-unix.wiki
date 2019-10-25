@@ -7,7 +7,7 @@
 |bc.s        | unknown; uses G2 display                                     |
 |bi.s        | B interpreter; works                                         |
 |bl.s        | B library; works                                             |
-|cas.s       | G2 character assembler; ???                                  |
+|cas.s       | G2 character assembler; may need work                        |
 |cat.s       | catenate; ???; not yet in image                              |
 |check.s     | f/s check program?; ???                                      |
 |chmod.s     | change file mode; ???; in image                              |
@@ -22,10 +22,10 @@
 |ds.s        | ???                                                          |
 |dsw.s       | remove untypable file names: see https://www.bell-labs.com/usr/dmr/www/1stEdman.html man12.pdf p4 |
 |edN.s       | editor; needs work?                                          |                                                      
-|fop.s       | floating point library; ???                                  |                                                             
+|fop.s       | floating point library; needs work?                          |                                                             
 |init.s      | init process; works; in image                                |                                                          
-|ln.s        | link files; not yet in image                                 |
-|ls.s        | list files; not yet in image                                 |                                                         
+|ln.s        | link files; in original-commands branch                      |
+|ls.s        | list files; in original-commands branch                      |                                                         
 |maksys.s    | write system to boot tracks; in image                        |   
 |moo.s       | bulls & cows game; ???                                       |
 |nm.s        | print namelist                                               |
