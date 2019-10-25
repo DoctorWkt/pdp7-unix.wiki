@@ -39,6 +39,9 @@ http://www.bitsavers.org/pdf/bellLabs/unix/Unix_2nd_Edition_Manual_Jun72.pdf
 1972: Second Edition Sources:  
 https://minnie.tuhs.org/cgi-bin/utree.pl?file=V2
 
+1972: DEC 18-bit systems Field Service list (UNIX system was #34?):  
+http://www.bitsavers.org/pdf/dec/internal/18bitServiceList1972.pdf
+
 1973: THE PROGRAMMING LANGUAGE B (Kernighan, Johnson):  
 https://www.bell-labs.com/usr/dmr/www/bintro.html
 
