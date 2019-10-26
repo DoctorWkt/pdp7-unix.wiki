@@ -77,3 +77,6 @@ https://www.princeton.edu/~hos/Mahoney/expotape.htm
 
 More oral histories:  
 http://doc.cat-v.org/unix/oral-history/
+
+undated:  Early UNIX file system formats (Norman Wilson):  
+https://www.teach.cs.toronto.edu/~norman/pers/old-unix/old-fs.html
