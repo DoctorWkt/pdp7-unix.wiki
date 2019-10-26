@@ -6,6 +6,10 @@ https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 1966: CTSS RUNOFF manual (Saltzer):  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
+1967: [QED] An Online Editor (Deutsch, Lampson):  
+http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm
+http://bwlampson.site/04-OnlineEditor/04-OnlineEditorPub.pdf
+
 1967: Project MAC BCPL Reference Manual M-352 (Richards):  
 https://www.bell-labs.com/usr/dmr/www/bcpl.html  
 http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
@@ -13,8 +17,14 @@ http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.p
 1968: On the Design of Display Processors (Meyer, Sutherland):  
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
 
+1968: Reference Manual Q.E.D. Time-Sharing Editor (Angluin, Deutsch):  
+http://bitsavers.trailing-edge.com/pdf/sds/9xx/940/ucbProjectGenie/mcjones/R-15_QED.pdf
+
 1970?: The UNIX Time-Sharing System DRAFT (Ritchie):  
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/UnixEditionZero.txt
+
+1970: QED Text Editor (Ritchie and Thompson):  
+https://www.bell-labs.com/usr/dmr/www/qedman.html
 
 1971: First Edition Manual Pages (Richards):  
 https://www.bell-labs.com/usr/dmr/www/1stEdman.html
@@ -80,3 +90,6 @@ http://doc.cat-v.org/unix/oral-history/
 
 undated:  Early UNIX file system formats (Norman Wilson):  
 https://www.teach.cs.toronto.edu/~norman/pers/old-unix/old-fs.html
+
+undated: An incomplete history of the QED Text Editor (Ritchie):  
+https://www.bell-labs.com/usr/dmr/www/qed.html
