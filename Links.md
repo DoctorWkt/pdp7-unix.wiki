@@ -29,7 +29,7 @@ https://www.bell-labs.com/usr/dmr/www/qedman.html
 1971: First Edition Manual Pages (Richards):  
 https://www.bell-labs.com/usr/dmr/www/1stEdman.html
 
-1971?: First Edition Sources:
+1971?: First Edition Sources:  
 https://minnie.tuhs.org/cgi-bin/utree.pl?file=V1  
 https://github.com/qrush/unix
 
