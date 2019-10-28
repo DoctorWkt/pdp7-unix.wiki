@@ -89,6 +89,15 @@ https://www.bell-labs.com/usr/dmr/www/primevalC.html
 1993: The Development of the C Language (Ritchie):  
 https://www.bell-labs.com/usr/dmr/www/chist.html
 
+1998: Space Travel: Exploring the solar system and the PDP-7 (Ritchie):  
+https://www.bell-labs.com/usr/dmr/www/spacetravel.html
+
+2001:  KEN, UNIX, AND GAMES (Ritchie):  
+https://www.bell-labs.com/usr/dmr/www/ken-games.html
+
+2001:  Yes, A video game contributed to Unix Development (Ritchie):  
+http://sites.fas.harvard.edu/~lib215/reference/history/spacetravel.html
+
 unknown: THE UNIX ORAL HISTORY PROJECT (interview with Thompson, Ritchie, McIlroy, Kernighan, Condon, Fraser):    
 https://www.princeton.edu/~hos/Mahoney/expotape.htm
 
