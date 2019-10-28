@@ -3,6 +3,9 @@ In Chronological order:
 1964: "Advice from McIlroy":  
 https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 
+1965: PDP-7 Users Handbook (DEC publication F-75):  
+http://www.bitsavers.org/pdf/dec/pdp7/F-75_PDP-7userHbk_Jun65.pdf
+
 1966: CTSS RUNOFF manual (Saltzer):  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
@@ -14,7 +17,7 @@ http://bwlampson.site/04-OnlineEditor/04-OnlineEditorPub.pdf
 https://www.bell-labs.com/usr/dmr/www/bcpl.html  
 http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
 
-Jan 1968: PDP-9 User Handbook (DEC Publication F-75): 
+Jan 1968: PDP-9 User Handbook (DEC Publication F-95): 
 http://www.bitsavers.org/pdf/dec/pdp9/PDP-9_UsersManual.pdf  
 RB09 Disk system on manual page 5-41 (pdf page 127).
 
