@@ -14,6 +14,10 @@ http://bwlampson.site/04-OnlineEditor/04-OnlineEditorPub.pdf
 https://www.bell-labs.com/usr/dmr/www/bcpl.html  
 http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
 
+Jan 1968: PDP-9 User Handbook (DEC Publication F-75): 
+http://www.bitsavers.org/pdf/dec/pdp9/PDP-9_UsersManual.pdf  
+RB09 Disk system on manual page 5-41 (pdf page 127).
+
 1968: On the Design of Display Processors (Meyer, Sutherland):  
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
 
