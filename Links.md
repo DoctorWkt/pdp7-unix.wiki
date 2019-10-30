@@ -9,7 +9,7 @@ http://www.bitsavers.org/pdf/dec/pdp7/F-75_PDP-7userHbk_Jun65.pdf
 1966: CTSS RUNOFF manual (Saltzer):  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
-1967: [QED] An Online Editor (Deutsch, Lampson):  
+Dec 1967: [QED] An Online Editor (Deutsch, Lampson):  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditorPub.pdf
 
