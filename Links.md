@@ -1,4 +1,4 @@
-In Chronological order:
+Historical and History documents for Early UNIX, In Chronological order:
 
 Oct 1964: "Advice from McIlroy":  
 https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
@@ -38,6 +38,10 @@ https://www.bell-labs.com/usr/dmr/www/1stEdman.html
 1971?: First Edition Sources:  
 https://minnie.tuhs.org/cgi-bin/utree.pl?file=V1  
 https://github.com/qrush/unix
+
+Jun 1972: Study of UNIX (Bashkow):  
+"Preliminary Release of UNIX Implementation Document"  
+https://minnie.tuhs.org/Archive/Distributions/Research/Dennis_v1/PreliminaryUnixImplementationDocument_Jun72.pdf
 
 1972: Users' Reference to B (Thompson):  
 https://www.bell-labs.com/usr/dmr/www/kbman.html  
