@@ -6,14 +6,14 @@ https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 1965: PDP-7 Users Handbook (DEC publication F-75):  
 http://www.bitsavers.org/pdf/dec/pdp7/F-75_PDP-7userHbk_Jun65.pdf
 
-1966: CTSS RUNOFF manual (Saltzer):  
+Dec 1966: CTSS RUNOFF manual (Saltzer):  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
 Dec 1967: [QED] An Online Editor (Deutsch, Lampson):  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditorPub.pdf
 
-1967: Project MAC BCPL Reference Manual M-352 (Richards):  
+Jul 1967: Project MAC BCPL Reference Manual M-352 (Richards):  
 http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
 
 Jan 1968: PDP-9 User Handbook (DEC Publication F-95): 
