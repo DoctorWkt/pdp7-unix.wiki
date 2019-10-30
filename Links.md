@@ -1,4 +1,4 @@
-Historical and History documents for Early UNIX, In Chronological order:
+Historical and History documents for Early UNIX (and predicessors of UNIX utilities), In Chronological order:
 
 Oct 1964: "Advice from McIlroy":  
 https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
