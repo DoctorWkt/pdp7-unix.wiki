@@ -1,6 +1,6 @@
 In Chronological order:
 
-1964: "Advice from McIlroy":  
+Oct 1964: "Advice from McIlroy":  
 https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 
 1965: PDP-7 Users Handbook (DEC publication F-75):  
