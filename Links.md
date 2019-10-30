@@ -20,16 +20,16 @@ Jan 1968: PDP-9 User Handbook (DEC Publication F-95):
 RB09 Disk system on manual page 5-41 (pdf page 127).  
 http://www.bitsavers.org/pdf/dec/pdp9/PDP-9_UsersManual.pdf#page=127 
 
-1968: On the Design of Display Processors (Meyer, Sutherland):  
+Jun 1968: On the Design of Display Processors (Meyer, Sutherland):  
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
 
-1968: Reference Manual Q.E.D. Time-Sharing Editor (Angluin, Deutsch):  
+Mar 1968: Reference Manual Q.E.D. Time-Sharing Editor (Angluin, Deutsch):  
 http://bitsavers.trailing-edge.com/pdf/sds/9xx/940/ucbProjectGenie/mcjones/R-15_QED.pdf
 
 1970?: The UNIX Time-Sharing System DRAFT (Ritchie):  
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/UnixEditionZero.txt
 
-1970: QED Text Editor (Ritchie and Thompson):  
+Jun 1970: QED Text Editor (Ritchie and Thompson):  
 https://www.bell-labs.com/usr/dmr/www/qedman.html
 
 Nov 1971: First Edition Manual Pages (Thompson and Ritchie):  
