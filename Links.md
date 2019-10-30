@@ -10,7 +10,7 @@ http://www.bitsavers.org/pdf/dec/pdp7/F-75_PDP-7userHbk_Jun65.pdf
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
 1967: [QED] An Online Editor (Deutsch, Lampson):  
-http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm
+http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditorPub.pdf
 
 1967: Project MAC BCPL Reference Manual M-352 (Richards):  
