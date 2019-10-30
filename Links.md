@@ -14,7 +14,6 @@ http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditorPub.pdf
 
 1967: Project MAC BCPL Reference Manual M-352 (Richards):  
-https://www.bell-labs.com/usr/dmr/www/bcpl.html  
 http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
 
 Jan 1968: PDP-9 User Handbook (DEC Publication F-95): 
@@ -82,6 +81,9 @@ https://www.cs.dartmouth.edu/~doug/reader.pdf
 
 1989: Interview with Doug McIlroy:  
 http://www.princeton.edu/~hos/mike/transcripts/mcilroy.htm
+
+???: Comments on history of BCPL/B/C (Ritche):  
+https://www.bell-labs.com/usr/dmr/www/bcpl.html
 
 ????: Primeval C: very early C compilers and language:  
 https://www.bell-labs.com/usr/dmr/www/primevalC.html
