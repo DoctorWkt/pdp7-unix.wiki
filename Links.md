@@ -24,7 +24,7 @@ http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.p
 
 Fall 1967: E. N. Pinson and C. Christensen, "Multi-Function Graphics for a Large Computer System," Proceedings of the Fall Joint Computer Conference of the American Federation of Information Processing Societies, 1967, pp. 697-711. [GRAPHIC-2, GRIN2]  
 https://dl.acm.org/citation.cfm?id=1465704  
-https://archive.org/details/TN_Multi-function_graphics_for_a_large_computer__20171030_0974
+https://ia800601.us.archive.org/34/items/TN_Multi-function_graphics_for_a_large_computer__20171030_0974/TN_Multi-function_graphics_for_a_large_computer__20171030_0974.pdf
 
 Dec 1967: [QED] An Online Editor (Deutsch, Lampson):  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm  
