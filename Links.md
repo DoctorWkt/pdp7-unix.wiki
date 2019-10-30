@@ -3,28 +3,45 @@ Historical and History documents for Early UNIX (and predicessors of UNIX utilit
 Oct 1964: "Advice from McIlroy":  
 https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 
+1965: Graphic-1 (PDP-5 + Type 340 + 7094):  
+https://www.musicainformatica.org/topics/graphic-1-2.php
+
+1965: ‘Graphic 1’ William H. Ninke, Carl Christensen, Henry S. McDonald and Max Mathews  
+https://120years.net/graphic-1-max-mathews-lawrence-rosler-usa-1968/
+
+November 1965: Graphic 1: a remote graphical display console system (Ninke):  
+https://dl.acm.org/citation.cfm?id=1463983  
+https://techchannel.att.com/playvideo/2012/09/07/AT&T-Archives-Graphic-1
+
 1965: PDP-7 Users Handbook (DEC publication F-75):  
 http://www.bitsavers.org/pdf/dec/pdp7/F-75_PDP-7userHbk_Jun65.pdf
 
 Dec 1966: CTSS RUNOFF manual (Saltzer):  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
+Jul 1967: Project MAC BCPL Reference Manual M-352 (Richards):  
+http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
+
+Fall 1967: E. N. Pinson and C. Christensen, "Multi-Function Graphics for a Large Computer System," Proceedings of the Fall Joint Computer Conference of the American Federation of Information Processing Societies, 1967, pp. 697-711. [GRAPHIC-2, GRIN2]  
+https://dl.acm.org/citation.cfm?id=1465704  
+https://archive.org/details/TN_Multi-function_graphics_for_a_large_computer__20171030_0974
+
 Dec 1967: [QED] An Online Editor (Deutsch, Lampson):  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditorPub.pdf
-
-Jul 1967: Project MAC BCPL Reference Manual M-352 (Richards):  
-http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
 
 Jan 1968: PDP-9 User Handbook (DEC Publication F-95): 
 RB09 Disk system on manual page 5-41 (pdf page 127).  
 http://www.bitsavers.org/pdf/dec/pdp9/PDP-9_UsersManual.pdf#page=127 
 
+Mar 1968: Reference Manual Q.E.D. Time-Sharing Editor (Angluin, Deutsch):  
+http://bitsavers.trailing-edge.com/pdf/sds/9xx/940/ucbProjectGenie/mcjones/R-15_QED.pdf
+
 Jun 1968: On the Design of Display Processors (Meyer, Sutherland):  
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
 
-Mar 1968: Reference Manual Q.E.D. Time-Sharing Editor (Angluin, Deutsch):  
-http://bitsavers.trailing-edge.com/pdf/sds/9xx/940/ucbProjectGenie/mcjones/R-15_QED.pdf
+1968: The Incredible Machine (GRAPHIC-1):  
+https://www.youtube.com/watch?list=PLxSThhEegmIdoaXHF0WqxsueTB1bSZcK1
 
 1970?: The UNIX Time-Sharing System DRAFT (Ritchie):  
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/UnixEditionZero.txt
