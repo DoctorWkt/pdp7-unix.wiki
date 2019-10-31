@@ -129,6 +129,9 @@ https://www.bell-labs.com/usr/dmr/www/ken-games.html
 2001:  Yes, A video game contributed to Unix Development (Ritchie):  
 http://sites.fas.harvard.edu/~lib215/reference/history/spacetravel.html
 
+Mar 2002: Five Little Languages and How They Grew: Talk at HOPL (Ritchie)  
+https://www.bell-labs.com/usr/dmr/www/hopl.html
+
 unknown: THE UNIX ORAL HISTORY PROJECT (interview with Thompson, Ritchie, McIlroy, Kernighan, Condon, Fraser):    
 https://www.princeton.edu/~hos/Mahoney/expotape.htm
 
