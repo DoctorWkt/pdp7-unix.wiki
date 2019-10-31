@@ -97,6 +97,11 @@ https://www.bell-labs.com/usr/dmr/www/hist.html
 1980: B used on Merganthaller Phototypesetter (Condon, Kernighan and Thompson):  
 https://www.cs.princeton.edu/~bwk/202/summer.scanned.pdf
 
+1982: Bell Labs CSTR-99  
+CTSS, Multics, TSS, UNIX: https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/94.pdf#page=11  
+GRAPHIC-I and II, UNIX-11, TROFF: 
+https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/94.pdf#page=15
+
 1984 net.unix-wizards posting of dsw.s, mention of ".." (Ritchie):  
 https://groups.google.com/forum/?hl=en#!search/dsw$20pdp7/net.unix-wizards/1vc2i3Uf7NY/6kd5ePEPU5YJ
 
