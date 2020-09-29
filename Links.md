@@ -25,9 +25,15 @@ http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.p
 Aug 1967: Towards standards for handwritten zero and oh (Bemer): _much ado about nothing (and a letter), or a partial dossier on distinguishing between handwritten zero and oh_  
 https://dl.acm.org/citation.cfm?doid=363534.363563
 
+Sept 25, 1967: W.H.Ninke, P.E.Rosenfeld "Appendix 1: GRAPHIC-2 IOT Instructions"
+http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Reference_196709.pdf
+
 Fall 1967: E. N. Pinson and C. Christensen, "Multi-Function Graphics for a Large Computer System," Proceedings of the Fall Joint Computer Conference of the American Federation of Information Processing Societies, 1967, pp. 697-711. [GRAPHIC-2, GRIN2]  
 https://dl.acm.org/citation.cfm?id=1465704  
 https://ia800601.us.archive.org/34/items/TN_Multi-function_graphics_for_a_large_computer__20171030_0974/TN_Multi-function_graphics_for_a_large_computer__20171030_0974.pdf
+
+??? 1967: WILLIAM H. NINKE: A SATELLITE DISPLAY CONSOLE SYSTEM FOR A MULTI-ACCESS CENTRAL COMPUTER (source unknown)
+http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Overview.pdf
 
 Dec 1967: [QED] An Online Editor (Deutsch, Lampson):  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm  
@@ -39,6 +45,9 @@ http://www.bitsavers.org/pdf/dec/pdp9/PDP-9_UsersManual.pdf#page=127
 
 Mar 1968: Reference Manual Q.E.D. Time-Sharing Editor (Angluin, Deutsch):  
 http://bitsavers.trailing-edge.com/pdf/sds/9xx/940/ucbProjectGenie/mcjones/R-15_QED.pdf
+
+April 9, 1968: P.E. Rosenfeld: "GRAPHIC 2 - Hardware Orcanization, Case -- 39991"
+http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Hardware_196804.pdf
 
 Jun 1968: On the Design of Display Processors (Meyer, Sutherland):  
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
