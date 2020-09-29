@@ -1,4 +1,9 @@
-Historical and History documents for Early UNIX (and predicessors of UNIX utilities), In Chronological order:
+Link to Norman WIlson's scans, at Unix Archive:
+https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/
+
+Historical and History documents for Early UNIX (and predecessors of UNIX utilities), In Chronological order:
+
+The cast-off PDP-7 appears to have been a prototype for the GRAPHICS-2 system, likely abandoned when PDP-9 based systems became available.
 
 Oct 1964: "Advice from McIlroy":  
 https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
@@ -19,21 +24,25 @@ http://www.bitsavers.org/pdf/dec/pdp7/F-75_PDP-7userHbk_Jun65.pdf
 Dec 1966: CTSS RUNOFF manual (Saltzer):  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
+May 18, 1967: P. E. Rosenfeld: PDP-7 and PDP-9 to 201A Data Phone Interface
+https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/02-hw.pdf
+
 Jul 1967: Project MAC BCPL Reference Manual M-352 (Richards):  
 http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
 
 Aug 1967: Towards standards for handwritten zero and oh (Bemer): _much ado about nothing (and a letter), or a partial dossier on distinguishing between handwritten zero and oh_  
 https://dl.acm.org/citation.cfm?doid=363534.363563
 
-Sept 25, 1967: W.H.Ninke, P.E.Rosenfeld "Appendix 1: GRAPHIC-2 IOT Instructions"
+Sept 25, 1967: W. H. Ninke, P. E. Rosenfeld "Appendix 1: GRAPHIC-2 IOT Instructions"
 http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Reference_196709.pdf
+https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/02-hw.pdf?page=5
 
 Fall 1967: E. N. Pinson and C. Christensen, "Multi-Function Graphics for a Large Computer System," Proceedings of the Fall Joint Computer Conference of the American Federation of Information Processing Societies, 1967, pp. 697-711. [GRAPHIC-2, GRIN2]  
 https://dl.acm.org/citation.cfm?id=1465704  
 https://ia800601.us.archive.org/34/items/TN_Multi-function_graphics_for_a_large_computer__20171030_0974/TN_Multi-function_graphics_for_a_large_computer__20171030_0974.pdf
+https://www.semanticscholar.org/paper/Multi-function-graphics-for-a-large-computer-system-Christensen-Pinson/5d1bd8bf976b0bb7874e9a7d3595bd8e8c10a321
 
-??? 1967: WILLIAM H. NINKE: A SATELLITE DISPLAY CONSOLE SYSTEM FOR A MULTI-ACCESS CENTRAL COMPUTER (source unknown)
-http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Overview.pdf
+
 
 Dec 1967: [QED] An Online Editor (Deutsch, Lampson):  
 http://bwlampson.site/04-OnlineEditor/04-OnlineEditor.htm  
@@ -51,6 +60,11 @@ http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Hardware_196804.pdf
 
 Jun 1968: On the Design of Display Processors (Meyer, Sutherland):  
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
+
+August 1968: WILLIAM H. NINKE: A SATELLITE DISPLAY CONSOLE SYSTEM FOR A MULTI-ACCESS CENTRAL COMPUTER (IFIP Congress (Volume 2) 1968: 962-969?)
+http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Overview.pdf
+https://dblp.org/rec/conf/ifip/Ninke68.html
+https://dblp.org/db/conf/ifip/ifip1968-2.html
 
 1968: The Incredible Machine (GRAPHIC-1):  
 https://www.youtube.com/watch?list=PLxSThhEegmIdoaXHF0WqxsueTB1bSZcK1
