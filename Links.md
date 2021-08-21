@@ -21,8 +21,15 @@ https://techchannel.att.com/playvideo/2012/09/07/AT&T-Archives-Graphic-1
 1965: PDP-7 Users Handbook (DEC publication F-75):  
 http://www.bitsavers.org/pdf/dec/pdp7/F-75_PDP-7userHbk_Jun65.pdf
 
-Dec 1966: CTSS RUNOFF manual (Saltzer):  
+Dec 1966: CTSS RUNOFF manual (Saltzer)
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
+
+April 16, 1967 Multics (CTSS?) TMGL Reference (Fenichel and McIlroy)
+https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-02.670417.tmgl-reference.pdf
+also:
+https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-02a.670512.tmgl-reference-addendum.pdf
+https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-00.670307.tmg-overview.pdf
+https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-01.670224.using-tmg.pdf
 
 May 18, 1967: P. E. Rosenfeld: PDP-7 and PDP-9 to 201A Data Phone Interface
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/02-hw.pdf
@@ -84,12 +91,14 @@ Jun 1972: Study of UNIX (Bashkow):
 "Preliminary Release of UNIX Implementation Document"  
 https://minnie.tuhs.org/Archive/Distributions/Research/Dennis_v1/PreliminaryUnixImplementationDocument_Jun72.pdf
 
+September 13, 1972:
+1972: PDP-11 TMG Manual (McIlroy): A Manual for the Tmg Compiler-writing Language
+https://amakukha.github.io/tmg/TMG_Manual_McIlroy_1972.html
+https://www.tuhs.org/Archive/Distributions/Research/1972_stuff/tmg.pdf
+
 1972: Users' Reference to B (Thompson):  
 https://www.bell-labs.com/usr/dmr/www/kbman.html  
 https://www.bell-labs.com/usr/dmr/www/kbman.pdf
-
-1972: PDP-11 TMG Manual (McIlroy):  
-https://www.tuhs.org/Archive/Distributions/Research/1972_stuff/tmg.pdf
 
 1972: US Patent 3,653,001: TIME-SHARED COMPUTER GRAPHCS SYSTEM HAVING DATA PROCESSING MEANS AT DISPLAY TERMINALS (Ninke):  
 https://patentimages.storage.googleapis.com/60/f1/93/cc31e936a68450/US3653001.pdf
