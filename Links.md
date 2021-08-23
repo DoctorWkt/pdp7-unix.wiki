@@ -11,10 +11,10 @@ https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
 1965: Graphic-1 (PDP-5 + Type 340 + 7094):  
 https://www.musicainformatica.org/topics/graphic-1-2.php
 
-1965: ‘Graphic 1’ William H. Ninke, Carl Christensen, Henry S. McDonald and Max Mathews  
+1965: ‘Graphic 1’ William H. Ninke, Carl Christensen, Henry S. McDonald and Max Mathews   
 https://120years.net/graphic-1-max-mathews-lawrence-rosler-usa-1968/
 
-November 1965: Graphic 1: a remote graphical display console system (Ninke):  
+November 1965: Graphic 1: a remote graphical display console system (Ninke):   
 https://dl.acm.org/citation.cfm?id=1463983  
 https://techchannel.att.com/playvideo/2012/09/07/AT&T-Archives-Graphic-1
 
@@ -66,7 +66,7 @@ http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Hardware_196804.pdf
 Jun 1968: On the Design of Display Processors (Meyer, Sutherland):  
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
 
-August 1968: WILLIAM H. NINKE: A SATELLITE DISPLAY CONSOLE SYSTEM FOR A MULTI-ACCESS CENTRAL COMPUTER (IFIP Congress (Volume 2) 1968: 962-969?)
+August 1968: WILLIAM H. NINKE: A SATELLITE DISPLAY CONSOLE SYSTEM FOR A MULTI-ACCESS CENTRAL COMPUTER (IFIP Congress (Volume 2) 1968: 962-969?)  
 http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Overview.pdf  
 https://dblp.org/rec/conf/ifip/Ninke68.html  
 https://dblp.org/db/conf/ifip/ifip1968-2.html
@@ -121,11 +121,11 @@ https://www.bell-labs.com/usr/dmr/www/btut.pdf
 1975: 6th Edition TMG (in PDP-11 assembler):  
 https://github.com/dspinellis/unix-history-repo/tree/Research-V6-Snapshot-Development/usr/source/tmg
 
-March 1978: UNIX Time-Sharing System Forward (McIlroy, Pinson, Tague): 
-BSTJ Vol. 57, No. 6, July-August 1978   
-https://ia802701.us.archive.org/12/items/bstj57-6-1899/bstj57-6-1899_text.pdf
-
-    Complete BSTJ issue scan (beware, from russia): http://emulator.pdp-11.org.ru/misc/1978.07_-_Bell_System_Technical_Journal.pdf
+March 1978: UNIX Time-Sharing System  BSTJ Vol. 57, No. 6, July-August 1978   
+Forward (McIlroy, Pinson, Tague):  
+https://ia802701.us.archive.org/12/items/bstj57-6-1899/bstj57-6-1899_text.pdf  
+Complete BSTJ issue scan (beware, from russia):  
+http://emulator.pdp-11.org.ru/misc/1978.07_-_Bell_System_Technical_Journal.pdf
 
 1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (Ritchie):  
 https://www.bell-labs.com/usr/dmr/www/hist.html
