@@ -35,7 +35,7 @@ May 18, 1967: P. E. Rosenfeld: PDP-7 and PDP-9 to 201A Data Phone Interface
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/02-hw.pdf
 
 Jul 1967: Project MAC BCPL Reference Manual M-352 (Richards):  
-http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.pdf
+https://www.bell-labs.com/usr/dmr/www/bcpl.pdf
 
 Aug 1967: Towards standards for handwritten zero and oh (Bemer): _much ado about nothing (and a letter), or a partial dossier on distinguishing between handwritten zero and oh_  
 https://dl.acm.org/citation.cfm?doid=363534.363563
