@@ -21,17 +21,17 @@ https://techchannel.att.com/playvideo/2012/09/07/AT&T-Archives-Graphic-1
 1965: PDP-7 Users Handbook (DEC publication F-75):  
 http://www.bitsavers.org/pdf/dec/pdp7/F-75_PDP-7userHbk_Jun65.pdf
 
-Dec 1966: CTSS RUNOFF manual (Saltzer)
+Dec 1966: CTSS RUNOFF manual (Saltzer)  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
-April 16, 1967 Multics (CTSS?) TMGL Reference (Fenichel and McIlroy)
-https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-02.670417.tmgl-reference.pdf
-also:
-https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-02a.670512.tmgl-reference-addendum.pdf
-https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-00.670307.tmg-overview.pdf
-https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-01.670224.using-tmg.pdf
+April 16, 1967 Multics (CTSS?) TMGL Reference (Fenichel and McIlroy)  
+https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-02.670417.tmgl-reference.pdf  
+also:  
+https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-02a.670512.tmgl-reference-addendum.pdf  
+https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-00.670307.tmg-overview.pdf  
+https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-01.670224.using-tmg.pdf  
 
-May 18, 1967: P. E. Rosenfeld: PDP-7 and PDP-9 to 201A Data Phone Interface
+May 18, 1967: P. E. Rosenfeld: PDP-7 and PDP-9 to 201A Data Phone Interface  
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/02-hw.pdf
 
 Jul 1967: Project MAC BCPL Reference Manual M-352 (Richards):  
@@ -40,13 +40,13 @@ http://web.eah-jena.de/~kleine/history/languages/Richards-BCPL-ReferenceManual.p
 Aug 1967: Towards standards for handwritten zero and oh (Bemer): _much ado about nothing (and a letter), or a partial dossier on distinguishing between handwritten zero and oh_  
 https://dl.acm.org/citation.cfm?doid=363534.363563
 
-Sept 25, 1967: W. H. Ninke, P. E. Rosenfeld "Appendix 1: GRAPHIC-2 IOT Instructions"
-http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Reference_196709.pdf
+Sept 25, 1967: W. H. Ninke, P. E. Rosenfeld "Appendix 1: GRAPHIC-2 IOT Instructions"  
+http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Reference_196709.pdf  
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/02-hw.pdf?page=5
 
 Fall 1967: E. N. Pinson and C. Christensen, "Multi-Function Graphics for a Large Computer System," Proceedings of the Fall Joint Computer Conference of the American Federation of Information Processing Societies, 1967, pp. 697-711. [GRAPHIC-2, GRIN2]  
 https://dl.acm.org/citation.cfm?id=1465704  
-https://ia800601.us.archive.org/34/items/TN_Multi-function_graphics_for_a_large_computer__20171030_0974/TN_Multi-function_graphics_for_a_large_computer__20171030_0974.pdf
+https://ia800601.us.archive.org/34/items/TN_Multi-function_graphics_for_a_large_computer__20171030_0974/TN_Multi-function_graphics_for_a_large_computer__20171030_0974.pdf  
 https://www.semanticscholar.org/paper/Multi-function-graphics-for-a-large-computer-system-Christensen-Pinson/5d1bd8bf976b0bb7874e9a7d3595bd8e8c10a321  
 
 Dec 1967: [QED] An Online Editor (Deutsch, Lampson):  
@@ -67,8 +67,8 @@ Jun 1968: On the Design of Display Processors (Meyer, Sutherland):
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
 
 August 1968: WILLIAM H. NINKE: A SATELLITE DISPLAY CONSOLE SYSTEM FOR A MULTI-ACCESS CENTRAL COMPUTER (IFIP Congress (Volume 2) 1968: 962-969?)
-http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Overview.pdf
-https://dblp.org/rec/conf/ifip/Ninke68.html
+http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Overview.pdf  
+https://dblp.org/rec/conf/ifip/Ninke68.html  
 https://dblp.org/db/conf/ifip/ifip1968-2.html
 
 1968: The Incredible Machine (GRAPHIC-1):  
@@ -91,9 +91,9 @@ Jun 1972: Study of UNIX (Bashkow):
 "Preliminary Release of UNIX Implementation Document"  
 https://minnie.tuhs.org/Archive/Distributions/Research/Dennis_v1/PreliminaryUnixImplementationDocument_Jun72.pdf
 
-September 13, 1972:
-1972: PDP-11 TMG Manual (McIlroy): A Manual for the Tmg Compiler-writing Language
-https://amakukha.github.io/tmg/TMG_Manual_McIlroy_1972.html
+September 13, 1972:  
+1972: PDP-11 TMG Manual (McIlroy): A Manual for the Tmg Compiler-writing Language  
+https://amakukha.github.io/tmg/TMG_Manual_McIlroy_1972.html  
 https://www.tuhs.org/Archive/Distributions/Research/1972_stuff/tmg.pdf
 
 1972: Users' Reference to B (Thompson):  
@@ -135,7 +135,7 @@ https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/
 1984 net.unix-wizards posting of dsw.s, mention of ".." (Ritchie):  
 https://groups.google.com/forum/?hl=en#!search/dsw$20pdp7/net.unix-wizards/1vc2i3Uf7NY/6kd5ePEPU5YJ
 
-1986:  A Research UNIX Reader: Annotated Excerpts from the Programmer’s Manual,1971-1986 (McIlroy):  
+c1986?:  A Research UNIX Reader: Annotated Excerpts from the Programmer’s Manual, 1971-1986 (McIlroy):  
 https://www.cs.dartmouth.edu/~doug/reader.pdf
 
 1989: Interview with Doug McIlroy:  
