@@ -167,7 +167,9 @@ https://www.princeton.edu/~hos/Mahoney/expotape.htm
 
 More oral histories:  
 http://doc.cat-v.org/unix/oral-history/
+    Al Aho, Lorinda Cherry, Joe Condon, Stu Feldman,  A.G. Fraser, Brian Kernighan, Doug McIlroy, Bob Morris, Sam Morgan, Dennis Ritchie, Berk Tague, Ken Thompson.
 
+Peter Weinberger
 undated:  Early UNIX file system formats (Norman Wilson):  
 https://www.teach.cs.toronto.edu/~norman/pers/old-unix/old-fs.html
 
