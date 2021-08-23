@@ -121,6 +121,12 @@ https://www.bell-labs.com/usr/dmr/www/btut.pdf
 1975: 6th Edition TMG (in PDP-11 assembler):  
 https://github.com/dspinellis/unix-history-repo/tree/Research-V6-Snapshot-Development/usr/source/tmg
 
+March 1978: UNIX Time-Sharing System Forward (McIlroy, Pinson, Tague): 
+BSTJ Vol. 57, No. 6, July-August 1978   
+https://ia802701.us.archive.org/12/items/bstj57-6-1899/bstj57-6-1899_text.pdf
+
+    Complete BSTJ issue scan (beware, from russia): http://emulator.pdp-11.org.ru/misc/1978.07_-_Bell_System_Technical_Journal.pdf
+
 1979: The Evolution of the Unix Time-sharing System "an account of developments during 1968-1973" (Ritchie):  
 https://www.bell-labs.com/usr/dmr/www/hist.html
 
@@ -134,6 +140,10 @@ https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/
 
 1984 net.unix-wizards posting of dsw.s, mention of ".." (Ritchie):  
 https://groups.google.com/forum/?hl=en#!search/dsw$20pdp7/net.unix-wizards/1vc2i3Uf7NY/6kd5ePEPU5YJ
+
+October 1984,The Evolution of the UNIX Time-sharing System (Ritchie)  
+BSTJ Vol. 63, No.8:
+https://curtsinger.cs.grinnell.edu/teaching/2021S1/CSC213/files/unix_evolution.pdf
 
 c1986?:  A Research UNIX Reader: Annotated Excerpts from the Programmer’s Manual, 1971-1986 (McIlroy):  
 https://www.cs.dartmouth.edu/~doug/reader.pdf
