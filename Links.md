@@ -87,24 +87,24 @@ https://www.bell-labs.com/usr/dmr/www/1stEdman.html
 https://minnie.tuhs.org/cgi-bin/utree.pl?file=V1  
 https://github.com/qrush/unix
 
-Jun 1972: Study of UNIX (Bashkow):  
+January 7, 1972: Users' Reference to B (Thompson):  
+https://www.bell-labs.com/usr/dmr/www/kbman.html  
+https://www.bell-labs.com/usr/dmr/www/kbman.pdf
+
+June 1972: Study of UNIX (Bashkow):  
 "Preliminary Release of UNIX Implementation Document"  
 https://minnie.tuhs.org/Archive/Distributions/Research/Dennis_v1/PreliminaryUnixImplementationDocument_Jun72.pdf
+
+June 1972: Second Edition Manual (Thompson, Ritchie):  
+http://www.bitsavers.org/pdf/bellLabs/unix/Unix_2nd_Edition_Manual_Jun72.pdf
 
 September 13, 1972:  
 1972: PDP-11 TMG Manual (McIlroy): A Manual for the Tmg Compiler-writing Language  
 https://amakukha.github.io/tmg/TMG_Manual_McIlroy_1972.html  
 https://www.tuhs.org/Archive/Distributions/Research/1972_stuff/tmg.pdf
 
-1972: Users' Reference to B (Thompson):  
-https://www.bell-labs.com/usr/dmr/www/kbman.html  
-https://www.bell-labs.com/usr/dmr/www/kbman.pdf
-
 1972: US Patent 3,653,001: TIME-SHARED COMPUTER GRAPHCS SYSTEM HAVING DATA PROCESSING MEANS AT DISPLAY TERMINALS (Ninke):  
 https://patentimages.storage.googleapis.com/60/f1/93/cc31e936a68450/US3653001.pdf
-
-1972?: Second Edition Manual (Thompson, Ritchie):  
-http://www.bitsavers.org/pdf/bellLabs/unix/Unix_2nd_Edition_Manual_Jun72.pdf
 
 1972: Second Edition Sources:  
 https://minnie.tuhs.org/cgi-bin/utree.pl?file=V2
