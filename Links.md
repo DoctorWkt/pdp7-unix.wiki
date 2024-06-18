@@ -3,7 +3,7 @@ https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/
 
 ## Historical and History documents for Early UNIX (and predecessors of UNIX utilities), In Chronological order:
 
-The cast-off PDP-7 appears to have been a prototype for the GRAPHICS-2 system, likely abandoned when PDP-9 based systems became available.
+The cast-off PDP-7 appears to have been a prototype workstation for the GRAPHIC-2 system, likely abandoned when PDP-9 based systems became available.
 
 Oct 1964: "Advice from McIlroy":  
 https://www.bell-labs.com/usr/dmr/www/mdmpipe.html
@@ -24,7 +24,7 @@ http://www.bitsavers.org/pdf/dec/pdp7/F-75_PDP-7userHbk_Jun65.pdf
 Dec 1966: CTSS RUNOFF manual (Saltzer)  
 http://web.mit.edu/Saltzer/www/publications/ctss/AH.9.01.html
 
-April 16, 1967 Multics (CTSS?) TMGL Reference (Fenichel and McIlroy)  
+April 16, 1967 Multics (CTSS?) TMGL Reference (Fenichel and McIlroy)   
 https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-02.670417.tmgl-reference.pdf  
 also:  
 https://people.csail.mit.edu/saltzer/Multics/Multics-Documents/MSPM/bn-4-02a.670512.tmgl-reference-addendum.pdf  
@@ -40,7 +40,7 @@ https://www.bell-labs.com/usr/dmr/www/bcpl.pdf
 Aug 1967: Towards standards for handwritten zero and oh (Bemer): _much ado about nothing (and a letter), or a partial dossier on distinguishing between handwritten zero and oh_  
 https://dl.acm.org/citation.cfm?doid=363534.363563
 
-Sept 25, 1967: W. H. Ninke, P. E. Rosenfeld "Appendix 1: GRAPHIC-2 IOT Instructions"
+Sept 25, 1967: W. H. Ninke, P. E. Rosenfeld "Appendix 1: GRAPHIC-2 IOT Instructions:  
 http://www.bitsavers.org/pdf/att/Bell_Labs/graphics-2/Graphic-2_Reference_196709.pdf  
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/02-hw.pdf?page=5
 
