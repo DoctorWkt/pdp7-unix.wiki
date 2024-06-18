@@ -61,7 +61,7 @@ Mar 1968: Reference Manual Q.E.D. Time-Sharing Editor (Angluin, Deutsch):
 http://bitsavers.trailing-edge.com/pdf/sds/9xx/940/ucbProjectGenie/mcjones/R-15_QED.pdf
 
 April 9, 1968: P.E. Rosenfeld: "GRAPHIC 2 - Hardware Orcanization, Case -- 39991"
-http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Hardware_196804.pdf
+http://www.bitsavers.org/pdf/att/Bell_Labs/graphics-2/Graphic-2_Hardware_196804.pdf
 
 Jun 1968: On the Design of Display Processors (Meyer, Sutherland):  
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
@@ -96,7 +96,7 @@ June 1972: Study of UNIX (Bashkow):
 https://minnie.tuhs.org/Archive/Distributions/Research/Dennis_v1/PreliminaryUnixImplementationDocument_Jun72.pdf
 
 June 1972: Second Edition Manual (Thompson, Ritchie):  
-http://www.bitsavers.org/pdf/bellLabs/unix/Unix_2nd_Edition_Manual_Jun72.pdf
+http://www.bitsavers.org/pdf/att/Bell_Labs/unix/Unix_2nd_Edition_Manual_Jun72.pdf
 
 September 13, 1972:  
 1972: PDP-11 TMG Manual (McIlroy): A Manual for the Tmg Compiler-writing Language  
