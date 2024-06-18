@@ -40,8 +40,8 @@ https://www.bell-labs.com/usr/dmr/www/bcpl.pdf
 Aug 1967: Towards standards for handwritten zero and oh (Bemer): _much ado about nothing (and a letter), or a partial dossier on distinguishing between handwritten zero and oh_  
 https://dl.acm.org/citation.cfm?doid=363534.363563
 
-Sept 25, 1967: W. H. Ninke, P. E. Rosenfeld "Appendix 1: GRAPHIC-2 IOT Instructions"  
-http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Reference_196709.pdf  
+Sept 25, 1967: W. H. Ninke, P. E. Rosenfeld "Appendix 1: GRAPHIC-2 IOT Instructions"
+http://www.bitsavers.org/pdf/att/Bell_Labs/graphics-2/Graphic-2_Reference_196709.pdf  
 https://www.tuhs.org/Archive/Distributions/Research/McIlroy_v0/02-hw.pdf?page=5
 
 Fall 1967: E. N. Pinson and C. Christensen, "Multi-Function Graphics for a Large Computer System," Proceedings of the Fall Joint Computer Conference of the American Federation of Information Processing Societies, 1967, pp. 697-711. [GRAPHIC-2, GRIN2]  
@@ -67,7 +67,7 @@ Jun 1968: On the Design of Display Processors (Meyer, Sutherland):
 http://cva.stanford.edu/classes/cs99s/papers/myer-sutherland-design-of-display-processors.pdf
 
 August 1968: WILLIAM H. NINKE: A SATELLITE DISPLAY CONSOLE SYSTEM FOR A MULTI-ACCESS CENTRAL COMPUTER (IFIP Congress (Volume 2) 1968: 962-969?)  
-http://www.bitsavers.org/pdf/bellLabs/graphics-2/Graphic-2_Overview.pdf  
+http://www.bitsavers.org/pdf/att/Bell_Labs/graphics-2//Graphic-2_Overview.pdf  
 https://dblp.org/rec/conf/ifip/Ninke68.html  
 https://dblp.org/db/conf/ifip/ifip1968-2.html
 
